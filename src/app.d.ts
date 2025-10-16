@@ -6,8 +6,13 @@ declare global {
             env: Env
             cf: CfProperties
             ctx: ExecutionContext
+            caches: { default: Cache  } & CacheStorage
         }
+        interface Session {}
+        // interface Locals {}
+        // interface Error {}
+        // interface Stuff {}
     }
 }
 
-export {};
+export {Platform};

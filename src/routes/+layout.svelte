@@ -8,4 +8,13 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-{@render children?.()}
+<div class="app">
+	<nav>
+		<a href="/">Home</a> 
+		<a href="/products">Products</a>
+		<a href="/images">Images</a>
+	</nav>
+	<main>
+		{@render children?.()}
+	</main>
+</div>
